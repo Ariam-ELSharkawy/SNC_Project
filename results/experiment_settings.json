@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "nodes": 10199,
+  "follower_edges": 308120,
+  "features": 788,
+  "train_size": 7139,
+  "test_size": 3060,
+  "poison_rate": 0.1,
+  "poisoned_training_labels": 713,
+  "structural_edge_changes_each_way": 3081,
+  "relation": "follower (edge_type=0)",
+  "test_labels_used_only_for_final_metrics": true,
+  "oof_disagreements": 1745,
+  "defense_removed_suspicious_training_labels": 872
+}

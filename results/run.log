@@ -1,0 +1,10 @@
+ accuracy  precision   recall       f1   tn  fp  fn  tp                                  model           scenario
+ 0.900654   0.777186 0.884709 0.827469 2027 209  95 729                    Logistic Regression              clean
+ 0.899346   0.776231 0.879854 0.824801 2027 209  99 725                    Logistic Regression  structural_change
+ 0.828431   0.627669 0.891990 0.736842 1800 436  89 735                    Logistic Regression          poisoning
+ 0.863072   0.693410 0.881068 0.776056 1915 321  98 726 Logistic Regression + label validation poisoning_defended
+ 0.875490   0.767189 0.771845 0.769510 2043 193 188 636                                    GCN              clean
+ 0.848693   0.716687 0.724515 0.720579 2000 236 227 597                                    GCN  structural_change
+ 0.833007   0.654492 0.804612 0.721829 1886 350 161 663                                    GCN          poisoning
+ 0.829085   0.639740 0.836165 0.724882 1848 388 135 689                 GCN + label validation poisoning_defended
+Gephi sample: 1200 nodes/4194 edges; communities=597; OOF disagreements=1745; removed=872

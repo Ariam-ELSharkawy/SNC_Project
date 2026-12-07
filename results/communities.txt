@@ -1,0 +1,1 @@
+greedy modularity communities on 1200-node follower sample: 597
